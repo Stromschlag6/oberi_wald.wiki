@@ -25,7 +25,7 @@ Dieses Dokument beschreibt die geplanten Standorte und Tageszeiten für die Aufn
   - **Videos**: 2–3-minütiger Clip mit langsamen Kameraschwenks über die Lichtung.
 
 **Standortkarte:**  
-![Screenshot Google Maps – Lichtung](./placeholder_lichtung.png)
+![Screenshot Google Maps – Lichtung](./wiki_images/Lichtung_im_Wald_markiert.png)
 
 ---
 
@@ -38,7 +38,7 @@ Dieses Dokument beschreibt die geplanten Standorte und Tageszeiten für die Aufn
   - **Videos**: Gefilmter Spaziergang entlang des Hauptwanderwegs, etwa 1 Minute.
 
 **Standortkarte:**  
-![Screenshot Google Maps – Waldweg und Aussichtspunkt](./wiki_images/Lichtung_im_Wald_markiert.png)
+![Screenshot Google Maps – Waldweg und Aussichtspunkt]()
 
 ---
 
