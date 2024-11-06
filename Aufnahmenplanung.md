@@ -21,8 +21,8 @@ Dieses Dokument beschreibt die geplanten Standorte und Tageszeiten für die Aufn
   - **Morgens**: Für Aufnahmen bei aufgehender Sonne und leichten Nebelschwaden.
   - **Abends**: Bei Sonnenuntergang für warme, tiefe Lichtverhältnisse.
 - **Geplante Aufnahmen**:
-  - **Bilder**: Weitwinkelaufnahmen der Lichtung mit besonderem Fokus auf Pflanzen im Sonnenlicht.
-  - **Videos**: 2–3-minütiger Clip mit langsamen Kameraschwenks über die Lichtung.
+  - **Bilder**: Aufnahmen der Lichtung mit besonderem Fokus auf Pflanzen im Sonnenlicht.
+  - **Videos**: Mximal einminütiger Clip mit langsamen Kameraschwenks über die Lichtung.
 
 **Standortkarte:**  
 ![Screenshot Google Maps – Lichtung](https://raw.githubusercontent.com/Stromschlag6/oberi_wald/refs/heads/main/wiki_images/Lichtung_im_Wald_markiert.png)
