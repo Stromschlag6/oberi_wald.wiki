@@ -56,7 +56,7 @@ In dieser Woche habe ich begonnen, Wireframes und das Layout der Website zu plan
 - **Strukturplanung**:
   - **Startseite**: Begrüßungsbild, kurzes Einführungsvideo, Überblick über den Inhalt der Seite
   - **Seite 1 – Natur & Tiere**: Bildergalerie mit kurzen Beschreibungen zu Flora und Fauna
-  - **Seite 2 – Wanderwege**: Kartenübersicht und Video, das die Wanderwege zeigt
+  - **Seite 2 – Waldwege**: Kartenübersicht und Video, das die Waldwege zeigt
   - **Seite 3 – Erfahrungen**: Texte über die persönliche Bedeutung des Waldes für die Anwohner
 
 - **Design-Ideen**:
