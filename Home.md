@@ -8,7 +8,7 @@ In den verschiedenen Wiki-Seiten findet ihr Details zur Projektplanung, Bild- un
 
 ## Wiki-Inhalte
 
-1. [Journal: Wochenprotokolle und Fortschritte](./journal.md)  
+1. [Journal: Wochenprotokolle und Fortschritte](Journal)  
    Verfolgt den wöchentlichen Fortschritt und seht, wie die Planung für das Projekt entwickelt wurde.
 
 2. [Aufnahmenplanung](./aufnahmenplanung.md)  
