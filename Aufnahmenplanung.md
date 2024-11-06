@@ -8,7 +8,7 @@ Dieses Dokument beschreibt die geplanten Standorte und Tageszeiten für die Aufn
 
 ### Hauptbereiche für Aufnahmen
 1. **Lichtungen und Waldinneres** – für großflächige Naturaufnahmen
-2. **Wanderwege und Aussichtspunkte** – für Details zu den Wanderwegen
+2. **Waldwege und Aussichtspunkte** – für Details zu den Waldwegen
 3. **Tierbeobachtungsbereiche** – für Tier- und Pflanzenaufnahmen
 4. **Abgelegene Waldstellen für Nachtaufnahmen** – für nächtliche Atmosphäre im Wald
 
@@ -29,29 +29,29 @@ Dieses Dokument beschreibt die geplanten Standorte und Tageszeiten für die Aufn
 
 ---
 
-### B. Wanderwege und Aussichtspunkte
-- **Ziel**: Präsentation der Wanderwege und wichtiger Aussichtspunkte.
-- **Position**: Hauptwanderweg und der Aussichtspunkt im südlichen Bereich des Waldes.
+### B. Waldwege und Aussichtspunkte
+- **Ziel**: Präsentation der Waldwege und wichtiger Aussichtspunkte.
+- **Position**: Grosse Waldwegekreuzung und Aussichtspunkt Goldenberg "Bäumli".
 - **Zeitpunkt**: Mittags für klare Sichtverhältnisse und hohen Kontrast.
 - **Geplante Aufnahmen**:
-  - **Bilder**: Detailaufnahmen der Wanderweg-Schilder und des Pfades, Landschaftsaufnahmen vom Aussichtspunkt.
-  - **Videos**: Gefilmter Spaziergang entlang des Hauptwanderwegs, etwa 3 Minuten.
+  - **Bilder**: Detailaufnahmen der Waldwege, Landschaftsaufnahmen vom Aussichtspunkt.
+  - **Videos**: Gefilmter Spaziergang entlang des Hauptwanderwegs, etwa 1 Minute.
 
 **Standortkarte:**  
-![Screenshot Google Maps – Wanderweg und Aussichtspunkt](./placeholder_wanderweg.png)
+![Screenshot Google Maps – Waldweg und Aussichtspunkt](./wiki_images/Lichtung_im_Wald_markiert.png)
 
 ---
 
 ### C. Tierbeobachtungsbereiche
 - **Ziel**: Fotografieren und Filmen von Tieren im Wald.
-- **Position**: Bereich mit erhöhtem Tieraufkommen, nördlich der Lichtung.
+- **Position**: Östlicher Waldrand und angrenzende Felder.
 - **Zeitpunkt**: Morgens oder am späten Nachmittag, wenn Tiere aktiver sind.
 - **Geplante Aufnahmen**:
-  - **Bilder**: Detailaufnahmen von Tieren (Vögel, Insekten) und Pflanzen im Lebensraum.
+  - **Bilder**: Detailaufnahmen von Tieren und Pflanzen im Lebensraum.
   - **Videos**: 1-minütige Clips von Tieren, falls möglich, mit Mikrofonaufnahme der Waldgeräusche.
 
 **Standortkarte:**  
-![Screenshot Google Maps – Tierbeobachtungsbereich](./placeholder_tiere.png)
+![Screenshot Google Maps – Tierbeobachtungsbereich](./wiki_images/Tierbeobachtungen.png)
 
 ---
 
@@ -61,10 +61,10 @@ Dieses Dokument beschreibt die geplanten Standorte und Tageszeiten für die Aufn
 - **Zeitpunkt**: Nacht, bevorzugt bei klarem Himmel für Sternenhimmel-Aufnahmen.
 - **Geplante Aufnahmen**:
   - **Bilder**: Langzeitbelichtungen der Baumkronen im Mondlicht, gegebenenfalls mit Taschenlampe akzentuierte Lichtpunkte.
-  - **Videos**: Statische Kameraaufnahme mit den Geräuschen der Nacht (ohne künstliches Licht).
+  - **Videos**: Statische Kameraaufnahme mit den Geräuschen der Nacht, falls möglich (ohne künstliches Licht).
 
 **Standortkarte:**  
-![Screenshot Google Maps – Nachtaufnahmebereich](./placeholder_nacht.png)
+![Screenshot Google Maps – Nachtaufnahmebereich](./wiki_images/Abgelegene_plaetze_Nachtaufnahmen.png)
 
 ---
 
