@@ -11,7 +11,7 @@ In den verschiedenen Wiki-Seiten findet ihr Details zur Projektplanung, Bild- un
 1. [Journal: Wochenprotokolle und Fortschritte](Journal)  
    Verfolgt den wöchentlichen Fortschritt und seht, wie die Planung für das Projekt entwickelt wurde.
 
-2. [Aufnahmenplanung](./aufnahmenplanung.md)  
+2. [Aufnahmenplanung](Aufnahmenplanung)  
    Detaillierte Informationen zur Planung der Bilder und Videos, einschließlich der Aufnahmeorte und Ausrüstung.
 
 3. **Wireframes und Webdesign-Entwürfe**  
@@ -24,5 +24,5 @@ In den verschiedenen Wiki-Seiten findet ihr Details zur Projektplanung, Bild- un
 - **Projektziel**: Den Oberwinterthurer Wald mit beeindruckenden Bildern und Videos erfassen und in einer leicht navigierbaren Webseite zum Leben erwecken.
 - **Inhalte**:
   - **Fotografie und Videografie**: Naturaufnahmen, die verschiedene Tageszeiten und Stimmungen im Wald zeigen.
-  - **Webdesign**: Eine intuitive Webseite mit einer Galerie, Informationen zu Wanderwegen, und interaktiven Elementen.
+  - **Webdesign**: Eine intuitive Webseite mit einer Galerie, Informationen zu Waldwegen, und interaktiven Elementen.
   - **Technische Details**: Planung und technische Anforderungen für die Aufnahmeausrüstung und -techniken.
