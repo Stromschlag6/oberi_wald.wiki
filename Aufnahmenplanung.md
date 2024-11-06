@@ -25,7 +25,7 @@ Dieses Dokument beschreibt die geplanten Standorte und Tageszeiten für die Aufn
   - **Videos**: 2–3-minütiger Clip mit langsamen Kameraschwenks über die Lichtung.
 
 **Standortkarte:**  
-![Screenshot Google Maps – Lichtung](./wiki_images/Lichtung_im_Wald_markiert.png)
+![Screenshot Google Maps – Lichtung](https://raw.githubusercontent.com/Stromschlag6/oberi_wald/refs/heads/main/wiki_images/Lichtung_im_Wald_markiert.png)
 
 ---
 
@@ -38,7 +38,7 @@ Dieses Dokument beschreibt die geplanten Standorte und Tageszeiten für die Aufn
   - **Videos**: Gefilmter Spaziergang entlang des Hauptwanderwegs, etwa 1 Minute.
 
 **Standortkarte:**  
-![Screenshot Google Maps – Waldweg und Aussichtspunkt]()
+![Screenshot Google Maps – Waldweg und Aussichtspunkt](https://raw.githubusercontent.com/Stromschlag6/oberi_wald/refs/heads/main/wiki_images/Aussichtspunkt_und_Waldwegkreuzung.png)
 
 ---
 
@@ -51,7 +51,7 @@ Dieses Dokument beschreibt die geplanten Standorte und Tageszeiten für die Aufn
   - **Videos**: 1-minütige Clips von Tieren, falls möglich, mit Mikrofonaufnahme der Waldgeräusche.
 
 **Standortkarte:**  
-![Screenshot Google Maps – Tierbeobachtungsbereich](./wiki_images/Tierbeobachtungen.png)
+![Screenshot Google Maps – Tierbeobachtungsbereich](https://raw.githubusercontent.com/Stromschlag6/oberi_wald/refs/heads/main/wiki_images/Tierbeobachtungen.png)
 
 ---
 
@@ -64,7 +64,7 @@ Dieses Dokument beschreibt die geplanten Standorte und Tageszeiten für die Aufn
   - **Videos**: Statische Kameraaufnahme mit den Geräuschen der Nacht, falls möglich (ohne künstliches Licht).
 
 **Standortkarte:**  
-![Screenshot Google Maps – Nachtaufnahmebereich](./wiki_images/Abgelegene_plaetze_Nachtaufnahmen.png)
+![Screenshot Google Maps – Nachtaufnahmebereich](https://raw.githubusercontent.com/Stromschlag6/oberi_wald/refs/heads/main/wiki_images/Abgelegene_plaetze_Nachtaufnahmen.png)
 
 ---
 
