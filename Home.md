@@ -14,7 +14,7 @@ In den verschiedenen Wiki-Seiten findet ihr Details zur Projektplanung, Bild- un
 2. [Aufnahmenplanung](Aufnahmenplanung)  
    Detaillierte Informationen zur Planung der Bilder und Videos, einschließlich der Aufnahmeorte und Ausrüstung.
 
-3. **Wireframes und Webdesign-Entwürfe**  
+3. [Wireframes und Webdesignentwürfe](Wireframes)  
    Übersicht der geplanten Webseite mit Screenshots der Wireframes und Designideen.
 
 ---
