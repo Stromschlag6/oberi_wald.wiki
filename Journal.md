@@ -83,3 +83,18 @@ Heute habe ich die Wireframes fertiggestellt und bin mit der Planung der Bilder 
 ---
 
 Die Planungsphase ist abgeschlossen, und ich freue mich darauf, die Ideen in den nächsten Wochen umzusetzen und den Oberwinterthurer Wald in all seinen Facetten auf der Webseite lebendig werden zu lassen.
+
+
+## Woche 8 - Freitag 08.11.2024, Eintrag 6 
+**Zielsetzung und Beginn der Umsetzung in React und Tailwind CSS**
+
+### Ziel für heute
+Heute beginne ich mit der praktischen Umsetzung der Webseite über den Oberwinterthurer Wald. Die Zielsetzung für die heutige Session ist es, die Homepage zu erstellen und eine Grundstruktur für das Projekt in **React** mit **Tailwind CSS** aufzubauen. Die Homepage dient als zentraler Einstiegspunkt und wird die grundlegende Navigation und das Hauptlayout der Seite enthalten.
+
+### Aufgaben für heute (ca. 1 Stunde)
+1. **Projekt-Setup mit React und Tailwind CSS:** Installation der grundlegenden Dependencies und Erstellung des Basislayouts.
+2. **Homepage-Layout in Tailwind CSS erstellen:** Eine einfache, responsive Startseite mit einem Begrüßungstext und Navigation zu den weiteren Seiten.
+3. **Dateistruktur aufsetzen:** Eine logische Struktur, die es ermöglicht, die weiteren Seiten („Über den Wald“, „Flora und Fauna“, „Sehenswürdigkeiten und Freizeitmöglichkeiten“) in den nächsten Schritten leicht hinzuzufügen.
+
+### Erwartetes Ergebnis
+Eine einfache, funktionale Homepage mit React und Tailwind, die als Grundlage für das restliche Projekt dient.
